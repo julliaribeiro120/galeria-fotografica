@@ -1,0 +1,57 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: sans-serif;
+    padding: 20px;
+    background-color: white; /* fundo branco */
+}
+
+/* título simples */
+header{
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+header h1{
+    font-size: 2rem;
+}
+
+/* galeria */
+.galeria{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+/* cards */
+.card{
+    width: 30%;
+    background-color: #f0f0f0;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    overflow: hidden;
+    text-align: center;
+}
+
+/* imagens padronizadas */
+.card img{
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+/* legenda */
+.card p{
+    padding: 10px;
+}
+
+/* responsivo */
+@media (max-width: 768px){
+    .card{
+        width: 100%;
+    }
+}
